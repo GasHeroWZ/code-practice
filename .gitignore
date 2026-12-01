@@ -1,0 +1,22 @@
+# 编译产物
+*.exe
+*.o
+*.obj
+
+# Code Runner / 判题器的临时文件
+tempCodeRunnerFile.*
+_j*.exe
+_o_*.txt
+_e_*.txt
+
+# 编辑器
+.vscode/*
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/settings.json
+
+# Python
+__pycache__/
+
+# 误放进来的第三方项目
+UnipusAI-Helper/
