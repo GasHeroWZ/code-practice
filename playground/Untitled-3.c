@@ -1,7 +1,15 @@
-#include<stdio.h>
-int main(){
-    int a=5,b=3,m=0;
-    m=(a>b?a:b);
-    printf("%d",m);
+#include <stdio.h>
+
+int main() {
+    int n;
+    while(scanf("%d",&n)!=EOF){
+        for(int i=0;i<n;i++){
+            for(int j=0;j<n;j++){
+                if(i==0||i==n-1||j==0||j==n-1)
+                printf("* ");
+                else printf("  ");
+            }printf("\n");
+        }
+    }
     return 0;
 }
